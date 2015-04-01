@@ -36,9 +36,12 @@ This page provides a quick reference to which Activities primarily belong to whi
   * -impact_found_device-
   * -impact_lost_device-
 
-## Threat Assessment
+## _Risk Assessment_
 * pre_mortum_risk_assessment_activity
 * process_mapping_activity
+
+## Threat Assessment
+* 
 
 ## User Device Investigation
 * ???
