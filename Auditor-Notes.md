@@ -1,0 +1,1 @@
+Stub page to collect different note-taking approaches
