@@ -2,12 +2,12 @@ This page provides a quick reference to which Activities primarily belong to whi
 
 ## _Audit Scoping_
 * interviews
-* assessment_plan
+* regional_context_research
 * ~capacity assessment~
  
 ## Audit Preparation
 * preparation
-* regional_context_research
+* assessment_plan
 * incident_response
 * confidentiality_agreement
 
