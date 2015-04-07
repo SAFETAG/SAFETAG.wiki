@@ -3,6 +3,7 @@ This page provides a quick reference to which Activities primarily belong to whi
 ## _Audit Scoping_
 * interviews
 * assessment_plan
+* ~capacity assessment~
  
 ## Audit Preparation
 * preparation
@@ -33,8 +34,8 @@ This page provides a quick reference to which Activities primarily belong to whi
 * private_data
 * data_mapping
 * data_lost_and_found
-  * -impact_found_device-
-  * -impact_lost_device-
+  * ~impact_found_device~
+  * ~impact_lost_device~
 
 ## _Risk Assessment_
 * pre_mortum_risk_assessment_activity
