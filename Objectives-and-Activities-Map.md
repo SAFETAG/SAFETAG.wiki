@@ -1,77 +1,111 @@
-This page provides a quick reference to which Activities primarily belong to which Objectives of the SAFETAG audit framework.  Some Activities provide valuable outputs to multiple objectives, and not all Activities are relevant or valuable for all organizations.
+This page provides a quick reference to which Exercises primarily belong to which Methods of the SAFETAG audit framework.  This also provides an overview of the data flow of each Method, and the engagement type of the possible exercises.
 
-## _Audit Scoping_
-* interviews
-* regional_context_research
-* ~capacity assessment~
- 
-## Audit Preparation
-* preparation
-* assessment_plan
-* incident_response
-* confidentiality_agreement
-
-## Reconnaissance
-* mx-record-search
-* dns-zone-transfer
-* recon-ng
-* _OSINT_
-
-## Network Discovery -and Mapping-
-* wireless_range_mapping
-* mac_filtering
-* wep_password_cracking
-* wpa_password_cracking
-* wps_pin_cracking
-
-## _Network Mapping and Scanning_
-* network_mapping
-* router_attacks
-* monitor_open_wireless_traffic
-* traffic_analysis
-
-## Data Assessment
-* private_data
-* data_mapping
-* data_lost_and_found
-  * ~impact_found_device~
-  * ~impact_lost_device~
-
-## _Risk Assessment_
-* pre_mortum_risk_assessment_activity
-* process_mapping_activity
-
-## Threat Assessment
-* 
-
-## User Device Investigation
-* ???
-* check_user_browser_vulns
-
-## Vulnerability Analysis
-* vulnerability_scanning
-* check_config_files
-* check_default_configs
-* check_mail_server_vulns
-* check_website_vulns
-* check_vuln_databases
-* unsigned_ntml_auth.md
-
-## Physical Assessment
-* guided_tour
-* physically_insecure_devices
-
-## Responsive Support
-* debrief
-* staff_feedback_survey
-* social_engineering
-
-## Reporting
-* un_addressed_concerns
-* identify_recommendations
-* identify_useful_resources
-
-## Follow Up
-* making_introductions
-* follow_up_meeting
-* long_term_follow_up
+| Method                       | Exercise                              | Data in                                              | Data out                                                                 | Type of engagement | Goals supported |
+|------------------------------|---------------------------------------|------------------------------------------------------|--------------------------------------------------------------------------|--------------------|-----------------|
+|                              |                                       |                                                      |                                                                          |                    |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| Preparation                  |                                       | Actors                                               | Actors, Barriers, Capacity                                               |                    |                 |
+|                              | assessment_plan                       |                                                      |                                                                          | interaction        |                 |
+|                              | confidentiality_agreement             |                                                      |                                                                          | interaction        |                 |
+|                              | (appendix: actual draft)              |                                                      |                                                                          |                    |                 |
+|                              | incident_response                     |                                                      |                                                                          | interaction        |                 |
+|                              | (appendix: travel_kit)                |                                                      |                                                                          |                    |                 |
+|                              | (appendix: password dictionary)       |                                                      |                                                                          |                    |                 |
+|                              | safetag_audit_timeline                |                                                      |                                                                          |                    |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| capacity_assessment          |                                       | Actors                                               | Actors, Activities, Assets, Barriers, Capacity, Threats, Vulnerabilities |                    |                 |
+|                              | interviews                            |                                                      |                                                                          | interaction        |                 |
+|                              | capacity_assessment_cheatsheet        |                                                      |                                                                          | interaction        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| context_research             |                                       | Actors, Activities, Threats, Vulnerabilities         | Actors, Activities, Barriers, Threats                                    |                    |                 |
+|                              | regional_context_research             |                                                      |                                                                          | research           |                 |
+|                              | technical_context_research            |                                                      |                                                                          | research           |                 |
+|                              | (interviews)                          |                                                      |                                                                          | interaction        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| data_assessment              |                                       | Actors, Activities, Assets                           | Actors, Activities, Assets, Barriers, Capacity, Vulnerabilities          |                    |                 |
+|                              | sensitive_data                        |                                                      |                                                                          | interaction        |                 |
+|                              | data_lost_and_found                   |                                                      |                                                                          | interaction        |                 |
+|                              | (impact_found_device)                 |                                                      |                                                                          | interaction        |                 |
+|                              | (impact_lost_device)                  |                                                      |                                                                          | interaction        |                 |
+|                              | private_data                          |                                                      |                                                                          | interaction        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| debrief                      |                                       | (all)                                                | Capacity, Barriers                                                       |                    |                 |
+|                              | (no activities.md)                    |                                                      |                                                                          | interaction        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| follow_up                    |                                       | (all)                                                | Capacity, Barriers                                                       |                    |                 |
+|                              | follow_up_meeting                     |                                                      |                                                                          | interaction        |                 |
+|                              | making_introductions                  |                                                      |                                                                          | interaction        |                 |
+|                              | long_term_follow_up                   |                                                      |                                                                          | interaction        |                 |
+|                              | staff_feedback_survey                 |                                                      |                                                                          | research           |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| network_access               |                                       | Assets                                               | Assets, Vulnerabilties                                                   |                    |                 |
+|                              | mac_filtering                         |                                                      |                                                                          | exploration        |                 |
+|                              | wep_password_cracking                 |                                                      |                                                                          | exploration        |                 |
+|                              | wpa_password_cracking                 |                                                      |                                                                          | exploration        |                 |
+|                              | wps_pin_cracking                      |                                                      |                                                                          | exploration        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| network_discovery            |                                       | (none)                                               | Actors, Assets                                                           |                    |                 |
+|                              | wireless_range_mapping                |                                                      |                                                                          | exploration        |                 |
+|                              | monitor_open_wireless_traffic         |                                                      |                                                                          | exploration        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| network_mapping              |                                       | Assets                                               | Assets, Vulnerabilities                                                  |                    |                 |
+|                              | network_scanning                      |                                                      |                                                                          | exploration        |                 |
+|                              | traffic_analysis                      |                                                      |                                                                          | exploration        |                 |
+|                              | (router_attacks)                      |                                                      |                                                                          | exploration        |                 |
+|                              | (monitor_open_wireless_traffic)       |                                                      |                                                                          | exploration        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| physical_assessment          |                                       | Actors, Assets, Threats                              | Assets, Vulnerabilities                                                  |                    |                 |
+|                              | guided_tour                           |                                                      |                                                                          | exploration        |                 |
+|                              | physically_insecure_devices           |                                                      |                                                                          | exploration        |                 |
+|                              | impact_found_device                   |                                                      |                                                                          | interaction        |                 |
+|                              | impact_lost_device                    |                                                      |                                                                          | interaction        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| reconnaissance               |                                       | Actors, Activities, Assets                           | Actors, Activities, Assets, Vulnerabilities                              |                    |                 |
+|                              | MISSING: GOOGLE DORKING               |                                                      |                                                                          | research           |                 |
+|                              | automated_recon                       |                                                      |                                                                          | research           |                 |
+|                              | mx-record-search                      |                                                      |                                                                          | exploration        |                 |
+|                              | dns-zone-transfer                     |                                                      |                                                                          | exploration        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| responsive_support           |                                       | (all)                                                | Capacity, Barriers                                                       |                    |                 |
+|                              | (N/A - resources only)                |                                                      |                                                                          | interaction        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| risk_modeling                |                                       | Actors, Activities, Assets, Threats, Vulnerabilities | Actors, Activities, Assets, Threats, Vulnerabilities                     |                    |                 |
+|                              | pre_mortum_risk_assessment_activity   |                                                      |                                                                          | interaction        |                 |
+|                              | process_mapping_activity              |                                                      |                                                                          | interaction        |                 |
+|                              | risk_matrix                           |                                                      |                                                                          | interaction        |                 |
+|                              | (sensitive_data)                      |                                                      |                                                                          | interaction        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| threat_assessment            |                                       | Actors, Activities, Threats                          | Threats                                                                  |                    |                 |
+|                              | (pre_mortum_risk_assessment_activity) |                                                      |                                                                          | interaction        |                 |
+|                              | (sensitive_data)                      |                                                      |                                                                          | interaction        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| user_device_assessment       |                                       | Actors, Assets, Vulnerabilities                      | Activities, Assets, Barriers, Capacity, Vulnerabilities                  |                    |                 |
+|                              | device_checklist                      |                                                      |                                                                          | interaction        |                 |
+|                              | day_in_the_life                       |                                                      |                                                                          | interaction        |                 |
+|                              | firewire                              |                                                      |                                                                          | exploration        |                 |
+|                              | password_security                     |                                                      |                                                                          | research           |                 |
+|                              | (physically_insecure_devices)         |                                                      |                                                                          | exploration        |                 |
+|                              | check_user_browser_vulns              |                                                      |                                                                          | exploration        |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| vulnerability_scanning       |                                       | Actors, Activities, Assets                           | Vulnerabilities                                                          |                    |                 |
+|                              | vulnerability_scanning                |                                                      |                                                                          | exploration        |                 |
+|                              | cms_version                           |                                                      |                                                                          | exploration        |                 |
+|                              | check_config_files                    |                                                      |                                                                          | exploration        |                 |
+|                              | router_attacks                        |                                                      |                                                                          | exploration        |                 |
+|                              | (Network access/mapping)              |                                                      |                                                                          | exploration        |                 |
+|                              | vulnerability_research                |                                                      |                                                                          | research           |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| (Reporting)                  |                                       |                                                      |                                                                          |                    |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| vulnerability_prioritization |                                       |                                                      |                                                                          |                    |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| recommendation_development   |                                       |                                                      |                                                                          |                    |                 |
+|                              | un_addressed_concerns                 |                                                      |                                                                          |                    |                 |
+|                              | identify_recommendations              |                                                      |                                                                          |                    |                 |
+|                              | identify_useful_resources             |                                                      |                                                                          |                    |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| resource_identification      |                                       |                                                      |                                                                          |                    |                 |
+|                              |  roadmap_development                  |                                                      |                                                                          |                    |                 |
+|                              |                                       |                                                      |                                                                          |                    |                 |
+| report_creation              |                                       |                                                      |                                                                          |                    |                 |
