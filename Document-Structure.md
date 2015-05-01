@@ -45,16 +45,14 @@ Concise Overview of what SAFETAG is, how it is done, and why it is done this way
 |Purpose|-|+|+|+|
 |Resources|-|+|+|-|
 |Approaches|-|+|+|+|
-|-> Exercise|||||
+| > Exercise|||||
 |--> Summary|-|-|+|-|
 |--> Approach|-|-|+|-|
 |--> Materials Needed|-|+|+|-|
+|--> Considerations|-|+|+|-|
 |--> Operational Security|-|+|+|-|
 |--> Instructions|-|+|-|-|
-|--> Considerations|-|+|+|-|
-|--> Output|-|-|+|-|
-|--> Reporting|-|+|-|-|
-|--> Resources|-|+|+|-|
+
 |--> Recommendations|-|-|-|-|
 
 ## Reporting Contents
