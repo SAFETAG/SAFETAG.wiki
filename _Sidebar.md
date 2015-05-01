@@ -3,7 +3,7 @@
 
 [Audit Content Map](https://github.com/OpenInternet/SAFETAG/wiki/Objectives-and-Activities-Map)
 
-[Audit Document Templating](https://github.com/OpenInternet/SAFETAG/wiki/Document-Structure)
+[Audit Document Templating](https://github.com/OpenInternet/SAFETAG/wiki/Audit-Document-Structure)
 
 [Curricula Document Templating](https://github.com/OpenInternet/SAFETAG/wiki/Curricula-Document-Template)
 
