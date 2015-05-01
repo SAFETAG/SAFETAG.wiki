@@ -31,26 +31,26 @@ Concise Overview of what SAFETAG is, how it is done, and why it is done this way
 |Agency Building|||||
 |Operational Security|-|+|+|-|
 
-## Objective Contents
+## Method Contents
 
 |Section|ADIDS|Hand Book|Guide|Overview|
 |---|---|---|---|---|
-|Quote|-|-|+|-|
+|Quote|-|-|-|-|
 |Summary|-|+|+|+|
 |Information Flow|-|+|+|+|
 |Guiding Questions|+|+|+|+|
 |Output|-|+|+|-|
 |Preparation|-|+|+|-|
+|Base Line Skills|+|-|+|-|
 |Purpose|-|+|+|+|
 |Resources|-|+|+|-|
 |Approaches|-|+|+|+|
-|-> Approach|-|+|+|-|
-|-> Activity|||||
+|-> Exercise|||||
 |--> Summary|-|-|+|-|
-|--> Base Line Skills|+|-|+|-|
-|--> Instructions|-|+|-|-|
-|--> Operational Security|-|+|+|-|
+|--> Approach|-|-|+|-|
 |--> Materials Needed|-|+|+|-|
+|--> Operational Security|-|+|+|-|
+|--> Instructions|-|+|-|-|
 |--> Considerations|-|+|+|-|
 |--> Output|-|-|+|-|
 |--> Reporting|-|+|-|-|
