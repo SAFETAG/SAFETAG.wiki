@@ -52,7 +52,6 @@ Concise Overview of what SAFETAG is, how it is done, and why it is done this way
 |--> Considerations|-|+|+|-|
 |--> Operational Security|-|+|+|-|
 |--> Instructions|-|+|-|-|
-
 |--> Recommendations|-|-|-|-|
 
 ## Reporting Contents
