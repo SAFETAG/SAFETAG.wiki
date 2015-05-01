@@ -1,9 +1,11 @@
 ## Documentation
 [Documentation](https://github.com/OpenInternet/SAFETAG/wiki/SAFETAG-Documentation)
 
-[Content Map](https://github.com/OpenInternet/SAFETAG/wiki/Objectives-and-Activities-Map)
+[Audit Content Map](https://github.com/OpenInternet/SAFETAG/wiki/Objectives-and-Activities-Map)
 
-[Document Templating](https://github.com/OpenInternet/SAFETAG/wiki/Document-Structure)
+[Audit Document Templating](https://github.com/OpenInternet/SAFETAG/wiki/Document-Structure)
+
+[Curricula Document Templating](https://github.com/OpenInternet/SAFETAG/wiki/Curricula-Document-Template)
 
 ## Discussion
 [Audit Notes](https://github.com/OpenInternet/SAFETAG/wiki/Auditor-Notes)
