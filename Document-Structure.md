@@ -200,17 +200,17 @@ Purpose - The justification for why this methodology is used.
 
 Approaches - Many of these audit activities can be completed in multiple ways depending upon auditor skill and the organizational technical setup and capacity. The approach section includes a list of exercises that can be used to carry out parts, or the whole, of the information collection for an audit activity.
 
-Exercise/Summary - A concise description of the exercise.
+Exercise/Summary - A concise description of the exercise. This describes the vulnerability of class of vulnerabilities (e.g. "PHP is out of date") and its overall impact
 
-Exercise/Overview - A bullet-point description of the exercise's process.  Included when only referencing an exercise from a method, instead of including the full exercise.
+Exercise/Overview - The overview is useful to clarify the more general steps, especially for cases where the walkthrough is very complex or involves multiple / parallel processes.  Also included when only referencing an exercise from a method, instead of including the full exercise.
 
-Exercise/Instructions - activity-specific step-by-step instructions on how to carry out the task, which can be ideally replicated by the organization's technical staff for follow-up verification.
+Exercise/Instructions - A multi-use guide with concise instructions for a skilled technologist to replicate or prove the vulnerability.  This is used in the SAFETAG curricula, by auditors needing to recall that random flag for that one command without going online, and for the organization's technical staff to verify that this vulnerability has been addressed.
 
 Exercise/Base Line Skills - The minimum skills required to safely carry out this methodology. (only if new skills)
 
 Exercise/Operational_security - Notes on safely carrying out the activity and protecting the data collected.
 
-Exercise/Recommendations -  Sample text of common recommendations for how to address vulnerabilities identified through this activity.
+Exercise/Recommendations -  Sample text of common recommendations for how to address vulnerabilities identified through this activity; e.g. "Work with the webmaster to update PHP and/or migrate to a hosting system which manages this automatically...")
 
 Resources - Links to resources that can be used to deepen an auditors understanding or guide them through the activity.
 
