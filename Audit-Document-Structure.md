@@ -1,8 +1,7 @@
 # Document Types
 
-## ADIDS
-A curriculum for training auditors.
-See: Level-Up, SaferJourno
+## Overview
+Concise Overview of what SAFETAG is, how it is done, and why it is done this way.
 
 ## Handbook
 A field book for auditors.
@@ -12,10 +11,8 @@ See: "Fieldbook for Boys and Men"
 An overarching guide to all of SAFETAG.
 See: Lonely Planet Guides, Rough Guides, Hitchhikers Guide to the Galaxy (fictional text)
 
-## Overview
-Concise Overview of what SAFETAG is, how it is done, and why it is done this way.
-
----
+## Curricula / ADIDS content
+(See https://github.com/OpenInternet/SAFETAG/wiki/Curricula-Document-Template)
 
 # Document Contents
 
@@ -30,6 +27,7 @@ Concise Overview of what SAFETAG is, how it is done, and why it is done this way
 |Risk Assessment|||||
 |Agency Building|||||
 |Operational Security|-|+|+|-|
+|Preparation|-|+|+|+|
 
 ## Method Contents
 
@@ -42,17 +40,17 @@ Concise Overview of what SAFETAG is, how it is done, and why it is done this way
 |Output|-|+|+|-|
 |Preparation|-|+|+|-|
 |Base Line Skills|+|-|+|-|
-|Purpose|-|+|+|+|
+|Purpose|+|+|+|+|
 |Resources|-|+|+|-|
 |Approaches|-|+|+|+|
-| > Exercise|||||
-|--> Summary|-|-|+|-|
-|--> Approach|-|-|+|-|
+| > Exercise|||+||
+|--> Summary|-|+|+|-|
+|--> Approach|-|+|+|-|
 |--> Materials Needed|-|+|+|-|
 |--> Considerations|-|+|+|-|
 |--> Operational Security|-|+|+|-|
-|--> Instructions|-|+|-|-|
-|--> Recommendations|-|-|-|-|
+|--> Instructions|-|+|+|-|
+|--> Recommendations|-|-|+|-|
 
 ## Reporting Contents
 
@@ -98,66 +96,6 @@ Concise Overview of what SAFETAG is, how it is done, and why it is done this way
 ||||||
 
 ---
-# Document Map
-
-## Intro
-
-* Introduction
-* Overview
-* The Audit Life-cycle
-* "Metro" Map
-* Risk Assessment
-* Agency Building
-* Operational Security
-* Preparation
-
-## Methods
-In Overview:
-
-* Quote
-* Summary
-* Purpose
-* Information Flow
-* Guiding Questions
-* Approaches
-
-Also in the full Guide:
-
-* Outputs
-* Operational Security
-* Preparation / Baseline Skills
-* Exercises (multiple per Method)
-  * Summary
-  * Overview
-  * Materials Needed
-  * Considerations / Operational Security
-  * Walkthrough Instructions
-  * Recommendations
-* Resources (multiple pulled in per Method)
-
-## Front & Back Matter
-
-* Title Page
-* License
-* Glossary
-* Disclaimers
-* How to Read This Guide
-
-## Curricula Content (using the ADIDS framework, see https://www.level-up.cc/leading-trainings/preparing-ADIDS-sessions/ )
-
-* Summary
-* Why it Matters
-* What Participants Will Learn
-* Objectives
-* Baseline Skills
-* Before you Start
-* Materials Needed
-* Activity
-* Discussion
-* Input
-* Deepening
-* Synthesis
-
 ## Templates
 
 The Templates folder has sub-folders which provide the default files and indices for methods, exercises, and curricula content.
@@ -228,6 +166,4 @@ Glossary
 Disclaimers
 
 How to Read This Guide
-
-## ADIDS Content
 
