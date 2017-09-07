@@ -3,13 +3,8 @@
 ## Overview
 Concise Overview of what SAFETAG is, how it is done, and why it is done this way.
 
-## Handbook
-A field book for auditors.
-See: "Fieldbook for Boys and Men"
-
 ## Guide
-An overarching guide to all of SAFETAG.
-See: Lonely Planet Guides, Rough Guides, Hitchhikers Guide to the Galaxy (fictional text)
+An overarching guide to all of SAFETAG, including every activity option
 
 ## Curricula / ADIDS content
 (See https://github.com/OpenInternet/SAFETAG/wiki/Curricula-Document-Template)
@@ -18,82 +13,81 @@ See: Lonely Planet Guides, Rough Guides, Hitchhikers Guide to the Galaxy (fictio
 
 ## Intro Contents
 
-|Section|ADIDS|Hand Book|Guide|Overview|
-|---|---|---|---|---|
-|Introduction|-|+|+|+|
-|Overview|||||
-|The Audit Life-cycle|+|+|+|+|
-|"Metro" Map|+|+|+|+|
-|Risk Assessment|||||
-|Agency Building|||||
-|Operational Security|-|+|+|-|
-|Preparation|-|+|+|+|
+|Section|ADIDS|Guide|Overview|
+|---|---|---|---|
+|Introduction|-|+|+|
+|Overview|||
+|The Audit Life-cycle|+|+|+|
+|"Metro" Map|+|+|+|
+|Risk Assessment||||
+|Agency Building||||
+|Operational Security|-|+|-|
+|Preparation|-|+|+|
 
 ## Method Contents
 
-|Section|ADIDS|Hand Book|Guide|Overview|
-|---|---|---|---|---|
-|Quote|-|-|-|-|
-|Summary|-|+|+|+|
-|Information Flow|-|+|+|+|
-|Guiding Questions|+|+|+|+|
-|Output|-|+|+|-|
-|Preparation|-|+|+|-|
-|Base Line Skills|+|-|+|-|
-|Purpose|+|+|+|+|
-|Resources|-|+|+|-|
-|Approaches|-|+|+|+|
-| > Exercise|||+||
-|--> Summary|-|+|+|-|
-|--> Approach|-|+|+|-|
-|--> Materials Needed|-|+|+|-|
-|--> Considerations|-|+|+|-|
-|--> Operational Security|-|+|+|-|
-|--> Instructions|-|+|+|-|
-|--> Recommendations|-|-|+|-|
+|Section|ADIDS|Guide|Overview|
+|---|---|---|---|
+|Quote|-|-|-|
+|Summary|-|+|+|
+|Information Flow|-|+|+|
+|Guiding Questions|+|+|+|
+|Output|-|+|-|
+|Preparation|-|+|-|
+|Base Line Skills|+|+|-|
+|Purpose|+|+|+|
+|Resources|-|+|-|
+|Approaches|-|+|+|
+| > Activity|-|+|-|
+|--> Summary|-|+|-|
+|--> Approach|-|+|-|
+|--> Materials Needed|-|+|-|
+|--> Considerations|-|+|-|
+|--> Instructions|-|+|-|
+|--> Recommendations|-|+|-|
 
 ## Reporting Contents
 
-|Section|ADIDS|Hand Book|Guide|Overview|
-|---|---|---|---|---|
-|Quote|-|-|+|-|
-|Summary|-|+|+|+|
-|Guiding Questions|+|+|+|+|
-|Output|-|+|+|-|
-|Preparation|-|+|+|-|
-|Purpose|-|+|+|+|
-|Resources|-|+|+|-|
-|Approaches|-|+|+|+||
--> Approach|-|+|+|-|
-|-> Activity|||||
-|--> Summary|-|-|+|-|
-|--> Instructions|-|+|-|-|
-|--> Recommendations|-|-|-|-|
-|--> Base Line Skills|+|-|+|-|
-|--> Operational Security|-|+|+|-|
+|Section|ADIDS|Guide|Overview|
+|---|---|---|---|
+|Quote|-|+|-|
+|Summary|-|+|+|
+|Guiding Questions|+|+|+|
+|Output|-|+|-|
+|Preparation|-|+|-|
+|Purpose|-|+|+|
+|Resources|-|+|-|
+|Approaches|-|+|+||
+-> Approach|-|+|-|
+|-> Activity||||
+|--> Summary|-|+|-|
+|--> Instructions|-|-|-|
+|--> Recommendations|-|-|-|
+|--> Base Line Skills|+|+|-|
+|--> Operational Security|-|-|-|
 
 
 ## Front & Back Matter
 
-|Section|ADIDS|Hand Book|Guide|Overview|
+|Section|ADIDS|Guide|Overview|
 |---|---|---|---|---|
-|Title Page|+|+|+|+|
-|License|+|+|+|+|
-|Glossary|-|+|+|-|
-|Disclaimers|-|+|+|-|
-|How to Read This Guide|+|+|+|+|
+|Title Page|+|+|+|
+|License|+|+|+|
+|Glossary|-|+|-|
+|Disclaimers|-|+|-|
+|How to Read This Guide|+|+|+|
 
 ## ADIDS Content
 
-|Section|ADIDS|Hand Book|Guide|Overview|
-|---|---|---|---|---|
-||||||
+|Section|ADIDS|Guide|Overview|
+|---|---|---|---|
+|||||
 
 ## Templates
 
-|Section|ADIDS|Hand Book|Guide|Overview|
-|---|---|---|---|---|
-||||||
+|Section|ADIDS|Guide|Overview|
+|---|---|---|---|
+|||||
 
 ---
 ## Templates
