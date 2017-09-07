@@ -41,7 +41,7 @@ An overarching guide to all of SAFETAG, including every activity option
 
 ## Activity Contents
 
-|Section|ADIDS|Guide|Overview|
+|Section|ADIDS|Guide|Overview|Definition|
 
 |Summary|-|+|-| A concise description of the exercise. This describes the vulnerability of class of vulnerabilities (e.g. "PHP is out of date") and its overall impact|
 |Approach|-|+|-|The approach clarifies the more general steps, especially for cases where the walkthrough is very complex or involves multiple / parallel processes.  Also included when only referencing an exercise from a method, instead of including the full exercise.|
