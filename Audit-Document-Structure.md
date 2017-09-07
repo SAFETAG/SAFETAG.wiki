@@ -42,10 +42,10 @@ An overarching guide to all of SAFETAG, including every activity option
 ## Activity Contents
 
 |Section|ADIDS|Guide|Overview|Definition|
-
+|---|---|---|---|---|
 |Summary|-|+|-| A concise description of the exercise. This describes the vulnerability of class of vulnerabilities (e.g. "PHP is out of date") and its overall impact|
 |Approach|-|+|-|The approach clarifies the more general steps, especially for cases where the walkthrough is very complex or involves multiple / parallel processes.  Also included when only referencing an exercise from a method, instead of including the full exercise.|
-|Materials Needed|-|+|-|
+|Materials Needed|-|+|-|Optional, list of materials required for this activity|
 |Considerations|-|+|-| Notes on safely carrying out the activity and protecting the data collected, as well as other challenges (psycho-social, legal, ethical) to be aware of|
 |Walkthrough|-|+|-|A multi-use guide with concise instructions for a skilled technologist to replicate or prove the vulnerability.  This is used in the SAFETAG curricula, by auditors needing to recall that random flag for that one command without going online, and for the organization's technical staff to verify that this vulnerability has been addressed.|
 |Recommendations|-|+|-|Sample text of common recommendations for how to address vulnerabilities identified through this activity; e.g. "Work with the webmaster to update PHP and/or migrate to a hosting system which manages this automatically...")|
