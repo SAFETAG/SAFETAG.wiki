@@ -33,13 +33,13 @@ Activity contents live in the exercises folder under the language folder, so en/
 
 If adding an activity to multiple methods, select a primary method where it is the most relevant to that method's outputs, and for additional methods, link it in following this format:
 
-`
+```
 <div class="boxtext">
 #### Activity Title
 Covered in full in Primary Method:
 !INCLUDE "exercises/activity_title/approach.md"
 </div>
-`
+```
 
 Activities should operate at header 4 and below, the Activity title is h4, the major subheadings (below) are h5, so any headings within the content (most often used in the instructions/walkthrough file) must only be at h6.
 
