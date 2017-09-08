@@ -1,30 +1,16 @@
-# Document Types
+SAFETAG has currently three main compiled products - an overview guide, the full guide, and a curricula to help  train new auditors.  The overview is the easiest place to start. The full guide is a comprehensive collection of not only the method-based objectives of the audit, but a variety of specific activities an auditor might choose to use and combine to achieve those.  The Curricula is an ADIDS-based approach to training on SAFETAG content (read more about the curricula content here: https://github.com/SAFETAG/SAFETAG/wiki/Curricula-Document-Template)
 
-## Overview
-Concise Overview of what SAFETAG is, how it is done, and why it is done this way.
+Within all of these are smaller chunks of content which are used across the full range of SAFETAG "products." The tables below map out what content chunks exist across which products, and what they are.
 
-## Guide
-An overarching guide to all of SAFETAG, including every activity option
-
-## Curricula / ADIDS content
-(See https://github.com/OpenInternet/SAFETAG/wiki/Curricula-Document-Template)
-
-# Document Contents
-
-## Intro Contents
-
-|Section|ADIDS|Guide|Overview|
-|---|---|---|---|
-|Introduction|-|+|+|
-|Overview|||
-|The Audit Life-cycle|+|+|+|
-|"Metro" Map|+|+|+|
-|Risk Assessment||+|+|
-|Agency Building||+|+|
-|Operational Security|-|+|-|
-|Preparation|-|+|+|
+The Templates folder has sub-folders which provide the default files and indices for methods, exercises, and curricula content as defined below and at https://github.com/SAFETAG/SAFETAG/wiki/Curricula-Document-Template for the Curricula.
 
 ## Method Contents
+
+Method content lives in a folder under the language (e.g. en/methods/method_name/...)
+
+In addition to the content files below, each Method must also have two index files, a method_name.guide.md and a method_name.overview.md . The contents of these index files are generally the same for every method.  To have the method "included" in the SAFETAG build, these index files must be linked into the relevant master index file in the language folder (en/index.guide.md and en/index.overview.md).  See Activities below for how Activities are linked in to the methods.
+
+Methods should operate at header 2 and 3.  The Method title is h2, and the major subheadings (below) are h3.  No additional header levels should be used.
 
 |Section|ADIDS|Guide|Overview|Definition|
 |---|---|---|---|---|
@@ -41,6 +27,10 @@ An overarching guide to all of SAFETAG, including every activity option
 
 ## Activity Contents
 
+Activity contents live in the exercises folder under the language folder, so en/exercise/exercise_name/...). Activity contents also have an index file (within the same folder, not above it as with methods).  The index file needs to be updated with the title of the activity but is otherwise the same across most activities.
+
+Activities should operate at header 4 and below, the Activity title is h4, the major subheadings (below) are h5, so any headings within the content (most often used in the instructions/walkthrough file) must only be at h6.
+
 |Section|ADIDS|Guide|Overview|Definition|
 |---|---|---|---|---|
 |Summary|-|+|-| A concise description of the exercise. This describes the vulnerability of class of vulnerabilities (e.g. "PHP is out of date") and its overall impact|
@@ -49,6 +39,29 @@ An overarching guide to all of SAFETAG, including every activity option
 |Considerations|-|+|-| Notes on safely carrying out the activity and protecting the data collected, as well as other challenges (psycho-social, legal, ethical) to be aware of|
 |Walkthrough|-|+|-|A multi-use guide with concise instructions for a skilled technologist to replicate or prove the vulnerability.  This is used in the SAFETAG curricula, by auditors needing to recall that random flag for that one command without going online, and for the organization's technical staff to verify that this vulnerability has been addressed.|
 |Recommendations|-|+|-|Sample text of common recommendations for how to address vulnerabilities identified through this activity; e.g. "Work with the webmaster to update PHP and/or migrate to a hosting system which manages this automatically...")|
+
+## Front & Back Matter
+
+These sections operate at header level 1, and for the most part should be included in any custom creation of SAFETAG products.
+
+|Section|ADIDS|Guide|Overview|
+|---|---|---|---|
+|Title Page|+|+|+|
+|License|+|+|+|
+|Introduction|-|+|+|
+|Overview|||
+|The Audit Life-cycle|+|+|+|
+|"Metro" Map|+|+|+|
+|Risk Assessment||+|+|
+|Agency Building||+|+|
+|Operational Security|-|+|-|
+|Preparation|-|+|+|
+|Appendices|-|+|-|
+|Glossary|-|+|-|
+|Disclaimers|-|+|-|
+|How to Read This Guide|+|+|+|
+|Footnotes|-|+|+|
+
 
 ## Reporting Contents
 
@@ -69,24 +82,3 @@ An overarching guide to all of SAFETAG, including every activity option
 |--> Recommendations|-|-|-|
 |--> Base Line Skills|+|+|-|
 |--> Operational Security|-|-|-|
-
-
-## Front & Back Matter
-
-|Section|ADIDS|Guide|Overview|
-|---|---|---|---|
-|Title Page|+|+|+|
-|License|+|+|+|
-|Glossary|-|+|-|
-|Disclaimers|-|+|-|
-|How to Read This Guide|+|+|+|
-
-## ADIDS Content
-
-|Section|ADIDS|Guide|Overview|
-|---|---|---|---|
-|||||
-
-## Templates
-
-The Templates folder has sub-folders which provide the default files and indices for methods, exercises, and curricula content.
