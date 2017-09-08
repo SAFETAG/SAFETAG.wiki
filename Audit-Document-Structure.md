@@ -4,7 +4,7 @@ Within all of these are smaller chunks of content which are used across the full
 
 The Templates folder has sub-folders which provide the default files and indices for methods, exercises, and curricula content as defined below and at https://github.com/SAFETAG/SAFETAG/wiki/Curricula-Document-Template for the Curricula.
 
-## Method Contents
+## Methods
 
 Method content lives in a folder under the language (e.g. en/methods/method_name/...)
 
@@ -25,9 +25,21 @@ Methods should operate at header 2 and 3.  The Method title is h2, and the major
 |Activities|-|+|-|Specific activities to conduct in pursuit of this objective. See below|
 |Resources|-|+|-|Recommended reading, references, and additional options for conducting this work|
 
+
+
 ## Activity Contents
 
-Activity contents live in the exercises folder under the language folder, so en/exercise/exercise_name/...). Activity contents also have an index file (within the same folder, not above it as with methods).  The index file needs to be updated with the title of the activity but is otherwise the same across most activities.
+Activity contents live in the exercises folder under the language folder, so en/exercise/exercise_name/...). Activity contents also have an index file (within the same folder, not above it as with methods).  The index file needs to be updated with the title of the activity but is otherwise the same across most activities.  To link an activity to a method, please update both the activities.md file in the method folder, and also add it directly to index.guide.md under the method. The current build process uses the index.guide.md link, but for content tracking, it's best to update both.
+
+If adding an activity to multiple methods, select a primary method where it is the most relevant to that method's outputs, and for additional methods, link it in following this format:
+
+`
+<div class="boxtext">
+#### Activity Title
+Covered in full in Primary Method:
+!INCLUDE "exercises/activity_title/approach.md"
+</div>
+`
 
 Activities should operate at header 4 and below, the Activity title is h4, the major subheadings (below) are h5, so any headings within the content (most often used in the instructions/walkthrough file) must only be at h6.
 
