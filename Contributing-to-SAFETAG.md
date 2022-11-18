@@ -73,7 +73,7 @@ You can review your edits which are in draft or submitted by clicking on the '**
 
 # Advanced - Plain ol' Git
 
-If you prefer to contribute without using the Netlify CMS, you can clone the SAFETAG repository at [https://github.com/SAFETAG/SAFEETAG](https://github.com/SAFETAG/SAFEETAG) and use the workflow of your choice to create pull requests with your changes. The branch containing the text source is **guide-source** and you can find guide content within markdown files in the /content/ directory (see above for references to the sections contained in the folders). Note that the Netlify CMS approach is preferred as it is ‘on rails’ and less likely to produce errors.
+If you prefer to contribute without using the Netlify CMS, you can clone the SAFETAG repository at [https://github.com/SAFETAG/SAFEETAG](https://github.com/SAFETAG/SAFEETAG) and use the workflow of your choice to create pull requests with your changes.  You can find guide content within markdown files in the `/content/` directory (see above for references to the sections contained in the folders). Note that the Netlify CMS approach is preferred as it is ‘on rails’ and less likely to produce errors.
 
 
 
